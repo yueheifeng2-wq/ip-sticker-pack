@@ -250,3 +250,12 @@ python3 scripts/build_stickers.py \
 | docx | 本说明文档的导出 | Markdown 转 Word 走官方转换脚本 |
 
 本技能只负责用户目标、领域规则、默认值、跨技能编排与验收标准，不复制官方技能的实现。
+
+---
+
+## 配套文件
+
+- `references/styles.md` —— 风格 prompt 配方库，选风格时先查这里，不要临场臆造风格词。
+- `references/quality_checklist.md` —— 质检清单，交付前逐条打勾，不过即重做该张。
+- `scripts/build_stickers.py` —— 拼版脚本，把成品单图拼成网格总览图并导出 manifest。
+- `docs/使用手册.md` —— 打包方式与工作流速查。
