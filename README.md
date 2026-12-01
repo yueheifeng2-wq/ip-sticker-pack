@@ -36,6 +36,14 @@ ip-sticker-pack/
 
 ## 快速开始
 
+**0. 克隆到 skills 目录**
+
+```bash
+git clone https://github.com/yueheifeng2-wq/ip-sticker-pack.git ~/.workbuddy/skills/ip-sticker-pack
+```
+
+Windows 路径换成 `%USERPROFILE%\.workbuddy\skills\ip-sticker-pack`。Claude Code 把 `.workbuddy` 换成 `.claude` 即可。
+
 **1. 拼版（脚本已实测通过）**
 
 ```bash
